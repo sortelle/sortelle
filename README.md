@@ -1,2 +1,2 @@
-# Hi👋 this is Mayank Krishna
+# Hi there
 🎓4th sem CS undergrad
